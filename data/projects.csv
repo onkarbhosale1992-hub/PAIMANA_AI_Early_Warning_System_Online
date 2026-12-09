@@ -1,0 +1,241 @@
+project_id,project_name,ministry,sector,original_cost_crore,revised_cost_crore,expenditure_crore,planned_duration_months,elapsed_months,progress_pct,milestones_delayed,contractor_count,land_acquisition_pct,actual_cost_overrun_pct,actual_delay_months
+IPMD-0001,Infrastructure Project 001,Telecom,Social Infrastructure,3379.83,4209.87,900.78,35,32.6,90.8,3,1,86.3,10.6,0.0
+IPMD-0002,Infrastructure Project 002,Telecom,Coal & Mining,3636.24,3964.88,1620.53,113,39.6,10.4,4,1,80.2,12.8,10.1
+IPMD-0003,Infrastructure Project 003,Power,Transport & Logistics,7817.68,9322.73,6124.06,117,44.6,18.5,2,3,71.3,20.5,8.1
+IPMD-0004,Infrastructure Project 004,Power,Transport & Logistics,6900.28,8416.64,1465.67,75,57.8,43.9,3,3,72.9,30.4,6.1
+IPMD-0005,Infrastructure Project 005,Road Transport,Water & Sanitation,10866.29,10648.96,7952.0,111,59.1,23.3,2,1,82.7,0.0,13.1
+IPMD-0006,Infrastructure Project 006,Steel,Communication,21637.54,23260.98,13361.01,25,24.0,88.1,5,2,94.9,22.2,10.7
+IPMD-0007,Infrastructure Project 007,Power,Social Infrastructure,22998.84,25553.44,19619.85,107,89.1,77.5,0,6,66.9,12.4,5.1
+IPMD-0008,Infrastructure Project 008,Telecom,Water & Sanitation,9852.72,11864.36,9277.05,22,9.2,64.9,2,3,48.6,30.8,2.2
+IPMD-0009,Infrastructure Project 009,Railways,Transport & Logistics,14199.52,17153.88,2286.44,92,32.4,50.6,1,4,71.8,6.6,9.1
+IPMD-0010,Infrastructure Project 010,Telecom,Energy,23436.91,28820.08,21392.66,114,97.4,40.4,0,2,100.0,21.4,0.0
+IPMD-0011,Infrastructure Project 011,Power,Water & Sanitation,16904.24,18763.08,7665.91,88,64.4,56.2,2,1,85.0,12.5,4.4
+IPMD-0012,Infrastructure Project 012,Power,Water & Sanitation,1334.76,1733.91,870.78,35,25.8,67.3,2,1,79.7,36.0,1.7
+IPMD-0013,Infrastructure Project 013,Telecom,Coal & Mining,10692.62,12207.83,6965.77,20,7.9,52.3,1,1,57.4,18.4,3.7
+IPMD-0014,Infrastructure Project 014,Railways,Water & Sanitation,19352.0,21866.14,15452.67,60,43.1,48.7,4,3,50.9,26.3,6.6
+IPMD-0015,Infrastructure Project 015,Telecom,Communication,9961.16,10749.9,6033.37,36,11.9,0.0,4,5,82.9,22.7,12.1
+IPMD-0016,Infrastructure Project 016,Road Transport,Communication,23452.16,23507.35,9752.87,74,54.2,44.6,1,2,82.8,4.0,4.7
+IPMD-0017,Infrastructure Project 017,Steel,Transport & Logistics,5674.25,6445.08,2292.67,26,19.9,40.3,2,6,84.3,8.7,6.5
+IPMD-0018,Infrastructure Project 018,Power,Social Infrastructure,19436.06,22736.18,18115.14,59,28.4,39.5,5,1,58.1,16.7,9.3
+IPMD-0019,Infrastructure Project 019,Steel,Transport & Logistics,16771.45,19651.05,3623.18,29,14.6,55.3,5,2,68.7,0.0,15.4
+IPMD-0020,Infrastructure Project 020,Power,Transport & Logistics,16762.47,23460.93,8679.72,44,60.7,100.0,1,4,70.0,1.3,6.2
+IPMD-0021,Infrastructure Project 021,Power,Communication,8272.7,9720.96,3337.94,44,31.1,56.5,4,4,64.1,17.4,14.2
+IPMD-0022,Infrastructure Project 022,Power,Energy,7828.12,9263.78,1585.68,111,74.3,56.3,0,4,63.8,29.8,2.3
+IPMD-0023,Infrastructure Project 023,Railways,Water & Sanitation,10813.96,10625.92,1995.82,63,25.8,40.8,1,3,65.1,12.9,8.3
+IPMD-0024,Infrastructure Project 024,Road Transport,Communication,17325.82,19204.87,17484.66,115,90.6,53.0,3,6,40.3,12.8,3.0
+IPMD-0025,Infrastructure Project 025,Road Transport,Transport & Logistics,9341.87,10669.4,3367.08,116,80.3,65.5,2,2,62.6,24.2,17.2
+IPMD-0026,Infrastructure Project 026,Road Transport,Transport & Logistics,23960.85,28644.73,4853.17,71,51.0,88.7,2,1,38.0,25.0,7.0
+IPMD-0027,Infrastructure Project 027,Jal Shakti,Social Infrastructure,14890.15,16591.93,10890.1,83,76.6,52.1,3,5,65.5,8.3,8.8
+IPMD-0028,Infrastructure Project 028,Steel,Coal & Mining,11048.37,13033.06,8657.85,115,89.9,81.4,1,3,100.0,9.5,7.3
+IPMD-0029,Infrastructure Project 029,Road Transport,Social Infrastructure,15892.04,16201.88,9005.67,101,124.2,100.0,0,5,49.3,0.0,0.0
+IPMD-0030,Infrastructure Project 030,Power,Social Infrastructure,3371.22,4294.1,627.01,51,27.5,60.6,4,1,99.5,8.3,12.8
+IPMD-0031,Infrastructure Project 031,Telecom,Water & Sanitation,17602.33,22205.19,20306.97,114,55.9,59.9,2,2,31.5,17.8,2.7
+IPMD-0032,Infrastructure Project 032,Steel,Transport & Logistics,3843.54,3849.18,558.19,42,36.0,100.0,2,5,86.3,24.2,10.8
+IPMD-0033,Infrastructure Project 033,Power,Communication,20522.22,20111.78,6167.5,52,24.2,34.1,4,2,42.2,24.1,17.1
+IPMD-0034,Infrastructure Project 034,Telecom,Communication,1454.09,1536.95,702.96,73,61.9,67.8,2,3,57.1,30.2,13.5
+IPMD-0035,Infrastructure Project 035,Jal Shakti,Social Infrastructure,16824.05,19451.68,6043.49,72,28.0,9.0,1,2,80.3,10.7,2.1
+IPMD-0036,Infrastructure Project 036,Jal Shakti,Communication,18954.21,19542.59,12321.25,119,80.2,51.3,2,3,86.4,21.8,16.8
+IPMD-0037,Infrastructure Project 037,Power,Water & Sanitation,5134.33,5936.72,2946.58,31,34.9,100.0,1,5,66.4,2.7,0.0
+IPMD-0038,Infrastructure Project 038,Steel,Transport & Logistics,3119.46,3826.66,2558.18,37,25.0,42.4,3,1,100.0,23.2,7.3
+IPMD-0039,Infrastructure Project 039,Railways,Social Infrastructure,18978.8,23786.99,17654.84,83,62.5,42.0,1,2,30.4,6.1,2.8
+IPMD-0040,Infrastructure Project 040,Steel,Energy,7348.5,9329.53,5505.7,79,86.2,69.8,7,3,77.0,37.6,2.5
+IPMD-0041,Infrastructure Project 041,Road Transport,Water & Sanitation,12648.4,12395.43,7524.65,86,67.4,32.3,1,4,91.1,0.0,2.1
+IPMD-0042,Infrastructure Project 042,Jal Shakti,Transport & Logistics,8438.1,8269.34,2733.97,78,43.5,87.3,2,4,72.7,22.9,7.9
+IPMD-0043,Infrastructure Project 043,Steel,Communication,4215.36,5039.02,700.11,115,71.8,55.2,1,1,86.7,5.4,6.9
+IPMD-0044,Infrastructure Project 044,Road Transport,Water & Sanitation,23781.41,24807.5,20758.44,96,99.4,57.4,4,1,78.3,17.6,8.6
+IPMD-0045,Infrastructure Project 045,Telecom,Water & Sanitation,7898.38,8245.9,4292.3,101,102.4,75.2,2,5,91.9,9.6,4.1
+IPMD-0046,Infrastructure Project 046,Jal Shakti,Communication,11961.78,12027.2,2472.22,66,65.1,81.9,1,5,77.2,0.0,0.6
+IPMD-0047,Infrastructure Project 047,Road Transport,Transport & Logistics,9241.8,9772.59,2434.64,101,68.9,47.2,4,2,99.9,27.4,17.5
+IPMD-0048,Infrastructure Project 048,Power,Water & Sanitation,20559.26,24647.57,7678.53,91,46.7,33.0,1,3,88.2,22.8,6.3
+IPMD-0049,Infrastructure Project 049,Railways,Social Infrastructure,20295.5,19889.59,15326.52,98,72.2,63.1,1,4,71.6,9.8,0.9
+IPMD-0050,Infrastructure Project 050,Telecom,Coal & Mining,21716.73,21282.4,14267.91,102,31.4,6.0,1,6,75.2,10.3,6.9
+IPMD-0051,Infrastructure Project 051,Jal Shakti,Energy,7347.97,9207.85,6675.41,31,10.5,27.4,2,5,78.0,18.6,16.9
+IPMD-0052,Infrastructure Project 052,Power,Social Infrastructure,15719.05,18972.01,14483.93,55,27.1,21.9,2,2,76.0,25.2,5.4
+IPMD-0053,Infrastructure Project 053,Jal Shakti,Water & Sanitation,426.14,417.62,345.49,29,18.5,29.6,3,3,100.0,15.3,1.5
+IPMD-0054,Infrastructure Project 054,Telecom,Water & Sanitation,7057.74,6916.59,4015.78,116,90.1,67.5,2,1,65.1,13.6,16.0
+IPMD-0055,Infrastructure Project 055,Telecom,Social Infrastructure,13088.93,15341.35,7658.49,30,4.3,0.0,1,5,73.1,13.6,5.9
+IPMD-0056,Infrastructure Project 056,Power,Energy,8422.52,10349.23,3583.86,79,83.3,69.8,3,5,93.9,32.0,9.5
+IPMD-0057,Infrastructure Project 057,Telecom,Energy,24669.88,33868.75,23978.71,38,23.9,48.3,4,4,95.3,35.5,15.6
+IPMD-0058,Infrastructure Project 058,Jal Shakti,Water & Sanitation,16504.65,19895.29,3003.85,67,55.9,82.4,2,3,96.4,16.1,3.1
+IPMD-0059,Infrastructure Project 059,Road Transport,Communication,23069.81,27754.51,7504.01,20,20.7,73.7,4,5,82.6,30.6,12.4
+IPMD-0060,Infrastructure Project 060,Power,Coal & Mining,5636.04,6172.34,1055.63,42,32.6,70.6,2,5,91.7,0.0,19.4
+IPMD-0061,Infrastructure Project 061,Power,Energy,15907.01,18002.79,10431.64,57,61.5,55.4,3,2,100.0,5.6,13.3
+IPMD-0062,Infrastructure Project 062,Railways,Water & Sanitation,9556.25,10266.01,6094.59,57,32.9,24.9,4,3,100.0,21.3,9.2
+IPMD-0063,Infrastructure Project 063,Steel,Coal & Mining,16854.98,21312.44,19491.0,93,38.7,62.1,2,2,75.2,10.5,13.2
+IPMD-0064,Infrastructure Project 064,Railways,Coal & Mining,18643.42,21801.21,7380.73,83,55.1,52.8,1,6,100.0,2.2,16.1
+IPMD-0065,Infrastructure Project 065,Road Transport,Social Infrastructure,18022.6,22550.9,5772.68,60,27.9,29.7,2,2,100.0,16.9,1.7
+IPMD-0066,Infrastructure Project 066,Road Transport,Communication,6984.77,8110.27,2595.03,69,69.2,55.8,1,2,100.0,12.6,7.2
+IPMD-0067,Infrastructure Project 067,Railways,Social Infrastructure,21928.57,22184.01,15319.47,102,22.1,9.4,1,5,100.0,15.6,13.0
+IPMD-0068,Infrastructure Project 068,Jal Shakti,Energy,9527.23,10680.96,4255.39,42,32.4,64.0,1,4,61.7,22.2,3.7
+IPMD-0069,Infrastructure Project 069,Railways,Transport & Logistics,14637.39,18326.04,1769.46,56,40.6,51.3,0,1,89.3,9.6,3.8
+IPMD-0070,Infrastructure Project 070,Steel,Communication,23576.59,27534.51,6064.79,79,59.3,65.1,0,5,78.6,19.2,5.3
+IPMD-0071,Infrastructure Project 071,Road Transport,Energy,19746.7,19351.77,4335.48,29,16.5,38.3,3,1,78.5,6.8,13.7
+IPMD-0072,Infrastructure Project 072,Jal Shakti,Communication,4495.1,5619.87,4575.09,87,40.9,20.4,1,2,73.7,10.9,5.9
+IPMD-0073,Infrastructure Project 073,Steel,Energy,19927.61,21330.38,19361.36,45,27.8,94.3,2,5,82.0,0.0,1.2
+IPMD-0074,Infrastructure Project 074,Railways,Communication,7794.77,10037.77,4917.31,64,17.1,17.9,4,1,90.6,43.0,0.0
+IPMD-0075,Infrastructure Project 075,Steel,Social Infrastructure,8041.97,8724.61,4114.95,98,38.2,28.9,5,1,76.8,24.6,11.6
+IPMD-0076,Infrastructure Project 076,Jal Shakti,Energy,9437.16,9639.27,6203.0,47,25.4,48.1,2,3,86.4,0.0,13.2
+IPMD-0077,Infrastructure Project 077,Jal Shakti,Communication,10620.46,12988.42,10076.63,69,28.8,31.1,1,6,56.1,27.8,3.1
+IPMD-0078,Infrastructure Project 078,Railways,Communication,22223.74,21877.03,13968.24,66,33.0,81.8,4,4,67.0,10.9,16.6
+IPMD-0079,Infrastructure Project 079,Jal Shakti,Energy,15092.39,19105.52,8857.25,109,82.3,63.7,2,4,65.4,20.1,1.0
+IPMD-0080,Infrastructure Project 080,Power,Water & Sanitation,8229.03,8770.78,7474.95,42,4.2,24.2,0,6,89.3,6.0,1.5
+IPMD-0081,Infrastructure Project 081,Railways,Social Infrastructure,6614.01,7926.27,3246.33,59,26.7,39.2,2,5,90.2,4.5,9.1
+IPMD-0082,Infrastructure Project 082,Road Transport,Communication,22389.65,21941.86,7622.55,62,17.2,51.2,4,6,65.5,21.6,8.3
+IPMD-0083,Infrastructure Project 083,Power,Social Infrastructure,1076.62,1216.05,111.17,65,46.5,83.9,2,1,82.4,14.6,12.3
+IPMD-0084,Infrastructure Project 084,Steel,Communication,3151.72,3350.08,1165.85,115,97.3,65.1,1,3,80.3,0.0,2.1
+IPMD-0085,Infrastructure Project 085,Jal Shakti,Coal & Mining,23417.14,30863.62,6468.56,69,46.3,30.0,1,1,31.8,16.7,1.7
+IPMD-0086,Infrastructure Project 086,Jal Shakti,Transport & Logistics,17493.63,18100.03,11938.28,42,12.2,32.4,0,3,58.9,12.0,0.0
+IPMD-0087,Infrastructure Project 087,Jal Shakti,Communication,17305.07,19146.23,3658.25,85,42.7,3.4,3,1,87.5,25.0,15.8
+IPMD-0088,Infrastructure Project 088,Jal Shakti,Coal & Mining,14293.71,14723.6,3442.67,88,42.2,38.7,3,4,99.5,14.3,17.9
+IPMD-0089,Infrastructure Project 089,Road Transport,Water & Sanitation,2261.54,2551.87,1830.3,102,67.9,70.1,1,4,72.2,16.0,3.1
+IPMD-0090,Infrastructure Project 090,Road Transport,Transport & Logistics,9240.04,10589.42,9197.45,37,33.2,71.7,3,2,83.6,22.8,11.8
+IPMD-0091,Infrastructure Project 091,Steel,Coal & Mining,9025.31,11423.54,4198.34,37,19.7,24.9,1,3,100.0,9.0,8.2
+IPMD-0092,Infrastructure Project 092,Road Transport,Energy,10264.13,12454.17,6173.39,112,116.2,100.0,4,3,90.7,26.7,16.0
+IPMD-0093,Infrastructure Project 093,Telecom,Transport & Logistics,10976.04,10756.52,7464.87,35,26.6,72.1,4,5,77.6,8.1,11.4
+IPMD-0094,Infrastructure Project 094,Steel,Energy,17764.6,24056.48,6439.71,40,38.4,55.7,2,2,100.0,35.4,8.1
+IPMD-0095,Infrastructure Project 095,Power,Coal & Mining,151.49,173.76,71.23,74,42.7,13.8,7,2,79.3,21.8,4.2
+IPMD-0096,Infrastructure Project 096,Steel,Water & Sanitation,14755.1,18703.48,12400.21,28,9.2,5.2,3,1,100.0,21.1,13.5
+IPMD-0097,Infrastructure Project 097,Telecom,Transport & Logistics,18219.3,19905.13,16747.47,57,73.1,100.0,3,5,87.9,20.8,0.0
+IPMD-0098,Infrastructure Project 098,Telecom,Communication,18525.95,22674.44,16956.27,105,71.2,47.4,2,3,72.0,2.9,3.6
+IPMD-0099,Infrastructure Project 099,Jal Shakti,Transport & Logistics,1932.71,2166.0,1932.2,63,30.9,49.2,3,5,81.2,9.5,9.2
+IPMD-0100,Infrastructure Project 100,Telecom,Communication,3164.62,3472.76,1487.22,109,35.9,26.3,1,4,88.1,23.9,12.0
+IPMD-0101,Infrastructure Project 101,Jal Shakti,Communication,3260.49,3650.45,854.02,72,11.3,22.3,3,3,63.2,29.8,8.8
+IPMD-0102,Infrastructure Project 102,Steel,Social Infrastructure,9073.21,9358.96,8599.16,32,31.4,62.5,5,4,67.0,3.8,18.0
+IPMD-0103,Infrastructure Project 103,Telecom,Transport & Logistics,7321.44,8708.07,1015.6,63,44.7,82.2,1,2,86.4,4.5,6.8
+IPMD-0104,Infrastructure Project 104,Telecom,Water & Sanitation,7864.5,9276.58,3411.86,113,76.2,45.2,4,5,81.7,29.5,10.3
+IPMD-0105,Infrastructure Project 105,Jal Shakti,Communication,6994.11,8497.78,896.59,87,42.7,35.2,2,2,30.8,32.5,9.4
+IPMD-0106,Infrastructure Project 106,Jal Shakti,Coal & Mining,5960.58,7655.32,3639.06,29,21.8,63.5,4,1,100.0,10.3,14.4
+IPMD-0107,Infrastructure Project 107,Power,Transport & Logistics,14689.03,18472.78,11353.94,96,87.5,82.7,0,4,83.4,10.0,7.0
+IPMD-0108,Infrastructure Project 108,Road Transport,Water & Sanitation,8656.08,10287.74,8295.26,74,33.1,31.4,3,2,91.9,12.5,12.1
+IPMD-0109,Infrastructure Project 109,Jal Shakti,Water & Sanitation,9897.68,12480.2,6447.01,51,28.4,33.7,1,2,100.0,20.4,6.1
+IPMD-0110,Infrastructure Project 110,Railways,Communication,9524.57,11037.61,6899.96,107,30.0,19.7,3,4,100.0,0.0,3.2
+IPMD-0111,Infrastructure Project 111,Jal Shakti,Social Infrastructure,19320.92,24186.26,10000.64,117,39.2,68.3,2,3,87.8,13.5,3.7
+IPMD-0112,Infrastructure Project 112,Railways,Communication,14207.87,16030.48,9826.24,23,11.9,3.9,4,2,100.0,0.0,13.1
+IPMD-0113,Infrastructure Project 113,Power,Social Infrastructure,15895.8,15577.88,9624.91,60,41.6,62.8,5,6,59.4,12.6,6.5
+IPMD-0114,Infrastructure Project 114,Road Transport,Transport & Logistics,15675.6,16523.06,12922.88,102,116.1,89.9,3,5,71.0,23.1,4.7
+IPMD-0115,Infrastructure Project 115,Jal Shakti,Energy,6751.19,6922.66,1055.75,82,63.5,38.9,2,5,56.7,7.7,7.0
+IPMD-0116,Infrastructure Project 116,Power,Energy,14440.56,15649.56,6473.55,116,85.0,33.8,2,2,100.0,17.5,16.9
+IPMD-0117,Infrastructure Project 117,Road Transport,Communication,20218.05,22687.23,3603.64,71,47.8,38.6,3,1,64.9,40.7,9.8
+IPMD-0118,Infrastructure Project 118,Road Transport,Transport & Logistics,10290.02,11859.53,4114.16,53,46.8,43.7,3,5,73.5,2.6,14.9
+IPMD-0119,Infrastructure Project 119,Steel,Water & Sanitation,8571.12,10316.37,2046.93,65,39.0,40.2,2,3,73.6,21.8,8.9
+IPMD-0120,Infrastructure Project 120,Steel,Energy,11289.68,11468.49,4090.23,104,44.3,37.2,4,5,100.0,31.5,12.0
+IPMD-0121,Infrastructure Project 121,Road Transport,Coal & Mining,6765.95,7353.92,4466.95,21,10.4,40.9,2,1,51.5,14.4,2.5
+IPMD-0122,Infrastructure Project 122,Jal Shakti,Transport & Logistics,19054.32,23279.59,15700.88,62,41.2,18.8,5,6,100.0,12.3,20.3
+IPMD-0123,Infrastructure Project 123,Jal Shakti,Communication,17195.15,20866.19,10201.37,98,77.9,35.2,3,2,96.5,6.3,2.6
+IPMD-0124,Infrastructure Project 124,Power,Energy,23325.55,30081.08,8655.57,101,80.2,92.1,0,6,65.2,17.7,2.1
+IPMD-0125,Infrastructure Project 125,Power,Coal & Mining,7242.08,8052.28,2787.25,107,77.0,32.0,1,3,89.0,15.0,0.3
+IPMD-0126,Infrastructure Project 126,Railways,Water & Sanitation,15565.0,21911.22,2827.67,80,50.4,34.4,2,5,84.9,21.0,7.6
+IPMD-0127,Infrastructure Project 127,Jal Shakti,Transport & Logistics,13907.05,14774.11,8363.61,96,79.0,88.5,1,4,81.9,12.8,5.4
+IPMD-0128,Infrastructure Project 128,Telecom,Communication,1216.59,1192.26,366.28,45,33.4,42.7,6,3,51.5,17.5,13.5
+IPMD-0129,Infrastructure Project 129,Steel,Energy,1638.56,1800.53,1157.44,48,48.2,74.2,1,2,94.4,29.3,15.6
+IPMD-0130,Infrastructure Project 130,Steel,Coal & Mining,18116.96,17754.62,4281.78,96,52.2,60.6,1,4,74.7,0.0,11.7
+IPMD-0131,Infrastructure Project 131,Telecom,Coal & Mining,3666.15,4455.48,1296.58,88,64.1,80.1,3,1,59.6,39.9,10.7
+IPMD-0132,Infrastructure Project 132,Steel,Water & Sanitation,15987.35,17997.08,1557.62,90,54.6,56.9,0,6,100.0,24.4,0.3
+IPMD-0133,Infrastructure Project 133,Road Transport,Water & Sanitation,13010.69,12750.48,8764.83,109,59.9,31.7,2,4,93.1,12.8,0.0
+IPMD-0134,Infrastructure Project 134,Road Transport,Communication,18567.07,21499.06,15238.95,24,21.6,28.0,1,2,98.1,22.4,5.2
+IPMD-0135,Infrastructure Project 135,Road Transport,Energy,3095.26,3884.82,2692.24,37,28.2,47.2,0,6,90.2,28.7,11.3
+IPMD-0136,Infrastructure Project 136,Power,Communication,15511.65,16536.58,11456.36,104,61.0,49.7,1,4,45.5,9.4,6.2
+IPMD-0137,Infrastructure Project 137,Power,Coal & Mining,13832.25,15063.08,4562.03,67,41.4,40.1,6,1,67.4,7.2,13.3
+IPMD-0138,Infrastructure Project 138,Steel,Energy,2193.93,2293.58,509.52,82,43.8,34.2,1,6,74.6,3.8,4.8
+IPMD-0139,Infrastructure Project 139,Road Transport,Communication,24201.28,25784.15,20343.76,50,42.3,73.3,2,3,55.5,15.2,4.8
+IPMD-0140,Infrastructure Project 140,Jal Shakti,Energy,3396.22,3328.3,2476.43,33,23.9,43.6,1,4,46.1,30.6,1.9
+IPMD-0141,Infrastructure Project 141,Power,Social Infrastructure,24233.35,26787.65,14843.79,112,88.5,32.9,0,1,64.4,4.3,8.3
+IPMD-0142,Infrastructure Project 142,Telecom,Water & Sanitation,187.69,189.27,154.88,56,38.6,45.3,2,2,100.0,5.7,17.8
+IPMD-0143,Infrastructure Project 143,Jal Shakti,Social Infrastructure,4714.26,5427.07,4943.31,90,80.8,69.3,1,5,51.9,0.9,6.1
+IPMD-0144,Infrastructure Project 144,Power,Social Infrastructure,14880.92,18851.06,11275.4,70,69.4,85.6,2,5,82.8,17.3,4.3
+IPMD-0145,Infrastructure Project 145,Telecom,Coal & Mining,22434.23,27430.34,2847.45,62,32.5,36.1,0,4,100.0,20.8,6.7
+IPMD-0146,Infrastructure Project 146,Steel,Communication,23748.09,27674.34,16802.1,111,59.5,40.8,3,4,80.1,14.0,17.0
+IPMD-0147,Infrastructure Project 147,Jal Shakti,Communication,9944.1,12573.78,1663.67,100,64.7,30.1,2,2,71.3,2.1,6.2
+IPMD-0148,Infrastructure Project 148,Steel,Social Infrastructure,2883.41,3483.29,553.44,60,30.4,29.3,3,4,54.2,19.2,14.5
+IPMD-0149,Infrastructure Project 149,Railways,Energy,16727.39,17770.07,12849.68,50,31.2,36.1,2,3,64.3,18.2,18.3
+IPMD-0150,Infrastructure Project 150,Railways,Social Infrastructure,22635.14,26716.93,17038.24,69,61.0,51.0,2,3,76.4,25.1,4.9
+IPMD-0151,Infrastructure Project 151,Steel,Energy,24332.3,29393.53,25217.0,54,28.5,33.6,3,3,33.5,0.0,10.6
+IPMD-0152,Infrastructure Project 152,Power,Communication,7080.92,7816.48,3754.13,77,34.4,59.6,2,4,80.7,5.2,10.8
+IPMD-0153,Infrastructure Project 153,Telecom,Social Infrastructure,794.3,955.68,273.29,28,19.0,42.7,2,1,100.0,22.0,12.9
+IPMD-0154,Infrastructure Project 154,Power,Energy,12240.75,12641.41,4369.09,44,37.4,63.5,1,2,55.3,16.4,12.9
+IPMD-0155,Infrastructure Project 155,Steel,Energy,23262.72,27426.99,18379.92,21,13.6,14.7,0,3,100.0,26.6,3.8
+IPMD-0156,Infrastructure Project 156,Steel,Water & Sanitation,15533.58,18693.06,2380.93,119,51.7,38.2,1,5,66.3,14.0,14.0
+IPMD-0157,Infrastructure Project 157,Steel,Transport & Logistics,12835.19,14809.44,12798.81,80,59.9,79.6,1,3,100.0,13.6,0.0
+IPMD-0158,Infrastructure Project 158,Road Transport,Communication,24875.31,27366.5,18031.91,116,73.2,49.1,4,1,100.0,19.0,3.3
+IPMD-0159,Infrastructure Project 159,Power,Energy,6077.7,7089.3,4470.0,38,21.3,49.9,2,3,80.4,19.2,14.6
+IPMD-0160,Infrastructure Project 160,Jal Shakti,Transport & Logistics,2867.7,2964.71,2062.72,96,65.7,60.7,1,5,59.1,22.1,9.4
+IPMD-0161,Infrastructure Project 161,Power,Transport & Logistics,11981.67,12788.32,5420.83,100,78.4,80.3,1,1,69.9,12.4,5.9
+IPMD-0162,Infrastructure Project 162,Jal Shakti,Energy,22564.52,27074.87,20238.16,87,46.4,38.1,5,6,59.5,21.2,1.9
+IPMD-0163,Infrastructure Project 163,Steel,Communication,6243.7,7825.19,2862.44,35,24.0,49.9,1,4,68.9,26.8,1.4
+IPMD-0164,Infrastructure Project 164,Telecom,Water & Sanitation,14066.78,17370.47,14968.82,108,82.6,73.8,5,5,100.0,32.1,12.7
+IPMD-0165,Infrastructure Project 165,Railways,Energy,23690.48,26782.38,19046.3,25,11.5,25.9,2,6,56.7,26.8,10.5
+IPMD-0166,Infrastructure Project 166,Road Transport,Transport & Logistics,2965.2,3529.75,455.4,98,64.2,42.1,2,1,92.7,21.6,11.5
+IPMD-0167,Infrastructure Project 167,Power,Water & Sanitation,23714.45,25228.93,9244.12,107,61.0,36.1,3,4,66.2,11.8,10.2
+IPMD-0168,Infrastructure Project 168,Road Transport,Communication,3482.76,4054.01,1970.98,49,30.3,50.1,2,2,55.5,27.1,12.1
+IPMD-0169,Infrastructure Project 169,Jal Shakti,Communication,1819.01,1934.6,967.1,91,75.6,57.1,1,4,54.3,33.7,8.8
+IPMD-0170,Infrastructure Project 170,Telecom,Communication,9501.21,9459.48,4241.7,38,33.4,90.9,1,5,100.0,33.5,11.0
+IPMD-0171,Infrastructure Project 171,Road Transport,Energy,21058.05,24749.78,5719.51,60,42.9,51.2,1,5,98.9,13.6,2.5
+IPMD-0172,Infrastructure Project 172,Steel,Transport & Logistics,14227.15,15629.63,3075.67,73,69.0,58.2,2,2,72.7,13.5,16.1
+IPMD-0173,Infrastructure Project 173,Steel,Communication,1081.91,1205.61,807.54,117,52.0,58.1,2,5,67.5,12.2,0.4
+IPMD-0174,Infrastructure Project 174,Jal Shakti,Energy,14550.21,15126.27,8227.81,67,55.3,81.8,1,3,32.1,20.6,2.0
+IPMD-0175,Infrastructure Project 175,Telecom,Transport & Logistics,3881.84,5118.81,3726.22,98,52.9,74.1,2,1,48.2,27.0,1.4
+IPMD-0176,Infrastructure Project 176,Jal Shakti,Coal & Mining,4834.62,5765.69,1582.23,92,50.6,56.5,4,3,67.3,30.6,9.9
+IPMD-0177,Infrastructure Project 177,Telecom,Communication,19856.46,20700.98,5459.69,61,60.7,55.8,3,3,84.0,19.5,11.2
+IPMD-0178,Infrastructure Project 178,Telecom,Water & Sanitation,14740.22,17898.29,11990.73,48,41.7,95.7,2,6,53.3,19.4,3.2
+IPMD-0179,Infrastructure Project 179,Railways,Energy,18664.38,21357.28,16386.76,68,65.8,90.3,2,1,70.1,29.3,13.2
+IPMD-0180,Infrastructure Project 180,Railways,Energy,1369.66,1438.45,163.73,39,39.3,58.2,1,2,56.3,10.0,0.0
+IPMD-0181,Infrastructure Project 181,Railways,Communication,5631.43,5892.42,5210.23,83,13.9,6.0,3,4,72.2,9.8,21.9
+IPMD-0182,Infrastructure Project 182,Telecom,Coal & Mining,24658.48,30850.94,20620.84,102,88.4,39.5,3,2,92.0,21.7,9.5
+IPMD-0183,Infrastructure Project 183,Road Transport,Transport & Logistics,23397.91,25767.74,19613.81,28,12.2,36.3,6,2,100.0,26.8,19.2
+IPMD-0184,Infrastructure Project 184,Road Transport,Water & Sanitation,12059.63,14304.18,9775.49,34,29.5,45.5,3,4,58.9,28.1,7.9
+IPMD-0185,Infrastructure Project 185,Steel,Transport & Logistics,21885.35,23310.04,12788.19,85,103.5,99.9,1,4,83.7,28.1,0.3
+IPMD-0186,Infrastructure Project 186,Jal Shakti,Communication,16239.22,19436.52,2105.99,104,68.7,7.6,3,3,81.8,23.8,14.3
+IPMD-0187,Infrastructure Project 187,Railways,Coal & Mining,23195.78,27667.79,9195.91,66,14.6,35.9,4,5,100.0,10.5,9.0
+IPMD-0188,Infrastructure Project 188,Steel,Coal & Mining,13049.44,15610.31,5059.89,115,86.0,83.8,4,2,73.1,22.0,4.5
+IPMD-0189,Infrastructure Project 189,Steel,Communication,15670.51,18608.54,3280.93,42,27.5,53.5,2,5,93.2,34.5,11.9
+IPMD-0190,Infrastructure Project 190,Road Transport,Communication,12851.23,16184.61,2058.99,42,42.6,52.0,3,2,63.7,12.1,17.5
+IPMD-0191,Infrastructure Project 191,Power,Water & Sanitation,1721.4,2118.3,836.45,45,52.3,69.8,1,6,56.5,13.3,4.4
+IPMD-0192,Infrastructure Project 192,Power,Transport & Logistics,14149.89,15176.44,2071.48,23,14.9,60.7,3,6,75.2,25.8,21.6
+IPMD-0193,Infrastructure Project 193,Jal Shakti,Transport & Logistics,12636.17,16906.44,6055.53,97,37.9,0.0,2,4,69.1,0.0,5.9
+IPMD-0194,Infrastructure Project 194,Railways,Social Infrastructure,11230.35,12195.56,2731.68,73,32.1,44.3,5,3,73.6,24.5,1.9
+IPMD-0195,Infrastructure Project 195,Road Transport,Transport & Logistics,5944.5,6360.47,1720.19,33,11.6,0.0,3,6,92.6,23.8,2.9
+IPMD-0196,Infrastructure Project 196,Telecom,Coal & Mining,12851.88,14680.5,11070.22,28,9.5,15.1,2,3,92.7,25.2,23.5
+IPMD-0197,Infrastructure Project 197,Steel,Social Infrastructure,21599.17,26765.25,13454.69,106,59.0,29.8,2,5,63.1,23.1,5.6
+IPMD-0198,Infrastructure Project 198,Railways,Water & Sanitation,10664.6,12768.85,8135.91,30,22.5,54.2,0,3,62.8,19.8,7.8
+IPMD-0199,Infrastructure Project 199,Steel,Coal & Mining,1584.0,1604.2,345.65,78,31.9,38.1,5,3,59.2,15.1,0.0
+IPMD-0200,Infrastructure Project 200,Power,Communication,16271.21,17666.66,4356.35,54,33.3,35.2,2,4,92.2,13.5,13.2
+IPMD-0201,Infrastructure Project 201,Railways,Communication,22222.32,27865.62,16713.59,27,35.3,99.7,5,4,82.9,24.4,6.6
+IPMD-0202,Infrastructure Project 202,Jal Shakti,Coal & Mining,11485.01,13448.88,9442.23,94,25.0,0.0,2,5,80.0,26.7,4.7
+IPMD-0203,Infrastructure Project 203,Power,Energy,9887.24,11558.67,8804.21,103,82.6,58.8,7,1,59.1,32.2,14.6
+IPMD-0204,Infrastructure Project 204,Road Transport,Transport & Logistics,13187.78,12924.02,8002.91,39,27.4,28.0,2,1,82.0,10.5,0.0
+IPMD-0205,Infrastructure Project 205,Jal Shakti,Water & Sanitation,5297.61,6057.95,3630.65,52,31.7,43.2,7,5,65.3,34.5,13.7
+IPMD-0206,Infrastructure Project 206,Power,Social Infrastructure,23891.81,28014.53,2373.85,36,28.3,55.0,2,6,88.4,11.7,8.4
+IPMD-0207,Infrastructure Project 207,Jal Shakti,Communication,8199.75,8321.46,5036.28,106,60.6,42.8,3,6,63.9,0.1,9.3
+IPMD-0208,Infrastructure Project 208,Railways,Water & Sanitation,17653.37,17300.3,10930.6,71,31.5,32.7,3,3,77.0,12.5,7.7
+IPMD-0209,Infrastructure Project 209,Road Transport,Water & Sanitation,12329.85,14380.05,6322.58,42,29.8,48.0,2,6,76.4,29.0,0.0
+IPMD-0210,Infrastructure Project 210,Railways,Communication,21486.46,26527.8,4097.31,75,47.5,59.1,3,2,100.0,24.9,7.1
+IPMD-0211,Infrastructure Project 211,Railways,Coal & Mining,22406.26,22049.32,16686.91,33,25.7,43.9,5,3,97.1,14.3,15.2
+IPMD-0212,Infrastructure Project 212,Railways,Coal & Mining,14075.64,15503.18,1556.28,67,27.8,29.0,3,6,92.5,27.2,7.4
+IPMD-0213,Infrastructure Project 213,Jal Shakti,Energy,3996.6,5195.16,4677.45,94,37.8,26.3,2,2,96.1,25.9,11.1
+IPMD-0214,Infrastructure Project 214,Power,Social Infrastructure,9880.22,13133.06,10688.42,118,120.5,89.1,0,1,100.0,17.6,0.0
+IPMD-0215,Infrastructure Project 215,Railways,Coal & Mining,5553.62,6404.33,3323.96,98,63.3,43.8,4,4,78.2,24.4,9.3
+IPMD-0216,Infrastructure Project 216,Road Transport,Transport & Logistics,10951.22,10732.2,8893.5,55,43.5,48.7,4,4,86.0,15.4,8.1
+IPMD-0217,Infrastructure Project 217,Jal Shakti,Energy,6759.38,7844.98,1313.68,73,38.3,66.3,1,6,69.9,19.2,7.4
+IPMD-0218,Infrastructure Project 218,Railways,Water & Sanitation,2547.37,3184.11,1513.76,117,78.4,40.6,0,5,87.8,1.8,7.7
+IPMD-0219,Infrastructure Project 219,Road Transport,Water & Sanitation,17128.94,24703.71,20222.11,52,34.4,22.5,2,6,61.7,20.5,13.1
+IPMD-0220,Infrastructure Project 220,Railways,Social Infrastructure,10860.65,13715.8,4592.12,104,48.1,63.7,1,6,94.4,9.4,9.6
+IPMD-0221,Infrastructure Project 221,Jal Shakti,Transport & Logistics,17926.04,22095.67,13729.86,68,54.1,51.9,4,6,42.9,29.0,14.0
+IPMD-0222,Infrastructure Project 222,Telecom,Social Infrastructure,1455.39,1616.93,822.92,108,101.1,69.2,1,2,98.0,11.6,15.7
+IPMD-0223,Infrastructure Project 223,Railways,Water & Sanitation,19727.25,19332.7,13397.5,73,53.4,51.5,3,3,13.0,5.4,8.6
+IPMD-0224,Infrastructure Project 224,Telecom,Transport & Logistics,23092.52,24222.36,9803.02,114,102.4,64.3,1,4,90.3,16.5,4.6
+IPMD-0225,Infrastructure Project 225,Jal Shakti,Energy,1481.21,1540.28,1009.29,57,47.0,54.3,3,2,43.9,17.6,12.6
+IPMD-0226,Infrastructure Project 226,Power,Social Infrastructure,17779.2,19077.29,5605.47,96,60.1,14.7,2,6,34.1,18.7,19.0
+IPMD-0227,Infrastructure Project 227,Railways,Social Infrastructure,21481.7,26437.04,17659.44,79,54.2,53.1,1,2,93.5,8.3,9.8
+IPMD-0228,Infrastructure Project 228,Road Transport,Communication,2826.8,3264.58,2475.54,84,35.3,70.7,4,5,100.0,12.8,4.5
+IPMD-0229,Infrastructure Project 229,Power,Water & Sanitation,257.93,252.77,113.52,101,71.2,67.2,0,2,96.6,29.0,9.5
+IPMD-0230,Infrastructure Project 230,Jal Shakti,Transport & Logistics,5767.74,6360.23,1148.2,55,36.7,54.5,4,4,61.3,5.6,21.2
+IPMD-0231,Infrastructure Project 231,Road Transport,Communication,11299.16,14502.35,7211.89,68,64.9,63.3,0,5,100.0,15.9,5.8
+IPMD-0232,Infrastructure Project 232,Jal Shakti,Communication,9920.75,12302.11,6676.15,117,47.8,9.3,2,2,78.0,9.5,0.0
+IPMD-0233,Infrastructure Project 233,Jal Shakti,Transport & Logistics,1244.23,1644.34,535.82,36,13.6,12.1,1,6,84.9,35.3,0.0
+IPMD-0234,Infrastructure Project 234,Jal Shakti,Water & Sanitation,24526.12,24867.85,4312.16,100,78.5,42.9,3,6,18.0,35.1,1.1
+IPMD-0235,Infrastructure Project 235,Power,Energy,17749.17,21079.83,5274.64,98,25.2,0.0,2,6,73.8,41.1,8.9
+IPMD-0236,Infrastructure Project 236,Power,Water & Sanitation,23732.4,26138.99,12366.39,115,78.0,76.2,0,4,86.7,28.0,0.1
+IPMD-0237,Infrastructure Project 237,Steel,Water & Sanitation,10683.0,10834.47,7192.75,70,58.4,62.2,4,6,70.9,3.1,10.2
+IPMD-0238,Infrastructure Project 238,Railways,Energy,17255.18,18262.27,13763.67,92,29.0,9.9,1,1,95.8,3.0,12.2
+IPMD-0239,Infrastructure Project 239,Jal Shakti,Water & Sanitation,10261.01,10055.79,3118.79,97,73.8,54.3,7,3,99.7,21.3,6.1
+IPMD-0240,Infrastructure Project 240,Road Transport,Water & Sanitation,3162.17,3098.93,1735.14,63,44.4,80.8,3,1,100.0,9.5,0.0
